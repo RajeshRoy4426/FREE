@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "686635193306",
+    "project_id": "vmlfirebase-2b012",
+    "storage_bucket": "vmlfirebase-2b012.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:686635193306:android:ac11a86debc2b8cc6526e3",
+        "android_client_info": {
+          "package_name": "com.example.vmpl_mobile_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDnxCHtND272EIamKAeFWpx2z0aa2m_q3E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
